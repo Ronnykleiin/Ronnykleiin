@@ -9,6 +9,9 @@
 └── linux tooling & dotfiles   (arch, bash, docker, nginx)
 ```
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,php,bash,react,vite,tailwind,nodejs,arch,docker,nginx,git&theme=dark&perline=12" alt="Stack" />
-</div>
+| category | stack |
+| :--- | :--- |
+| `languages` | <img src="https://skillicons.dev/icons?i=ts,js,php,bash&theme=dark" height="32" alt="Languages" /> |
+| `technologies` | <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs&theme=dark" height="32" alt="Technologies" /> |
+| `os` | <img src="https://skillicons.dev/icons?i=arch,linux&theme=dark" height="32" alt="OS" /> |
+| `infra & tools` | <img src="https://skillicons.dev/icons?i=docker,nginx,git&theme=dark" height="32" alt="Infra & Tools" /> |
