@@ -8,3 +8,7 @@
 ├── backend & apis             (node.js, php)
 └── linux tooling & dotfiles   (arch, bash, docker, nginx)
 ```
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,php,bash,react,vite,tailwind,nodejs,arch,docker,nginx,git&theme=dark&perline=12" alt="Stack" />
+</div>
